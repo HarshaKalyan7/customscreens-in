@@ -1,0 +1,16 @@
+{
+  "name": "Custom Screens Hyderabad",
+  "short_name": "Custom Screens",
+  "description": "Window & Door Screen Solutions in Hyderabad — Pleated Mosquito Screens, Sliding Mesh Doors, Invisible Grills & UPVC Windows.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e2a38",
+  "icons": [
+    {
+      "src": "images/favicon.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    }
+  ]
+}
