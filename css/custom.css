@@ -188,6 +188,7 @@ body {
 .btn-default::before {
 	content: '\f0a9';
 	font-family: 'Font Awesome 6 Free';
+	font-weight: 900;
 	position: absolute;
 	top: 50%;
 	right: 0;
@@ -637,6 +638,8 @@ header.main-header .header-sticky.active {
 
 .main-menu ul li.submenu ul li.submenu>a:after {
 	content: '\f105';
+	font-family: 'Font Awesome 6 Free';
+	font-weight: 900;
 	float: right;
 }
 
@@ -5078,6 +5081,18 @@ header.main-header .header-sticky.active {
 
 .contact-info-item:hover .icon-box img {
 	filter: brightness(0) invert(1);
+}
+
+.contact-info-item .icon-box i {
+	position: relative;
+	font-size: 24px;
+	color: var(--accent-color);
+	transition: all 0.4s ease-in-out;
+	z-index: 1;
+}
+
+.contact-info-item:hover .icon-box i {
+	color: var(--white-color);
 }
 
 .contact-info-content h3 {
